@@ -13,3 +13,11 @@ mitm_logs
 .tmp*
 result*result
 result-*
+
+# Roborock iOS onboarding helper runtime files
+.roborock_onboard.conf
+.roborock_mitm.pid
+roborock_mitm.log
+.roborock_certificate.log
+.roborock_onboard.lock/
+.roborock_sessions/

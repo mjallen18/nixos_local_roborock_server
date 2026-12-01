@@ -25,7 +25,7 @@ let
 in
 python313Packages.buildPythonApplication {
   pname = "roborock-local-server";
-  version = "1.2.1";
+  version = "1.3.0-rc2";
   src = lib.cleanSource ../..;
 
   pyproject = true;
@@ -37,6 +37,7 @@ python313Packages.buildPythonApplication {
     cryptography
     fastapi
     gmpy2
+    pillow
     pycryptodome
     python-multipart
     uvicorn
